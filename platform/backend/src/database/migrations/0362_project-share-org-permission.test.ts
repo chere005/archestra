@@ -5,7 +5,7 @@ import db, { schema } from "@/database";
 import { describe, expect, test } from "@/test";
 
 const migrationSql = fs.readFileSync(
-  path.join(__dirname, "0359_project-share-org-permission.sql"),
+  path.join(__dirname, "0362_project-share-org-permission.sql"),
   "utf-8",
 );
 
@@ -50,7 +50,7 @@ async function getRolePermission(
   return JSON.parse(role.permission);
 }
 
-describe("0359 migration: backfill project:share-org onto custom roles", () => {
+describe("0362 migration: backfill project:share-org onto custom roles", () => {
   test("a role with project:update gains share-org, preserving other actions", async ({
     makeOrganization,
   }) => {

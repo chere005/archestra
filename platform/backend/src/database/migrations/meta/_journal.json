@@ -2535,6 +2535,13 @@
       "when": 1784736104302,
       "tag": "0361_skill_environments",
       "breakpoints": true
+    },
+    {
+      "idx": 362,
+      "version": "7",
+      "when": 1784737794357,
+      "tag": "0362_project-share-org-permission",
+      "breakpoints": true
     }
   ]
 }
